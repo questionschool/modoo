@@ -51,8 +51,10 @@ header {
 .logo { display: inline-flex; align-items: center; font-size: clamp(1.22rem, 3vw, 1.68rem); font-weight: 860; letter-spacing: -.056em; gap: .38rem; line-height: 1; white-space: nowrap }
 .logo b { color: var(--blue); font-weight: 845; margin-left: .04em }
 .logo img { width: 1.34em; height: auto }
-.logo img + span + img { margin-left: .43em }
-.logo span:last-child { font-size: .92em; letter-spacing: -.04em; font-weight: 805 }
+.logo a { display: inline-flex; align-items: center; gap: inherit; min-height: 2.25rem }
+.logo a + a { margin-left: .43em }
+.logo a + a span { font-size: .92em; letter-spacing: -.04em; font-weight: 805 }
+.logo a:hover span,.footer-brands a:hover { text-decoration: underline; text-underline-offset: .2em }
 nav { display: flex; align-items: center; gap: 1.75rem }
 nav button { font-size: .98rem; height: 2.7rem; font-weight: 660 }
 nav button:hover { color: #0044bf }
@@ -351,7 +353,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: c
 @media (max-width: 600px) {
   .logo { font-size: clamp(.78rem, 3.85vw, 1.26rem); gap: .14em }
   .logo img { width: 1.22em }
-  .logo img + span + img { margin-left: .23em }
+  .logo a + a { margin-left: .23em }
   nav { gap: .4rem }
   nav .mine span { display: none }
   nav .mine,nav .share { width: 2.28rem; height: 2.28rem; border-radius: 50%; background: #ffffffab; border: 1px solid #ffffffc7 }
@@ -373,6 +375,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: c
 .book a:hover .book-link { text-decoration: underline; text-underline-offset: .2em }
 .school-icon { display: inline-block; width: 1.45rem; height: 1.45rem; background: url("./question-school.png") center 20% / 373% auto no-repeat }
 .footer-brands { display: flex; align-items: center; justify-content: center; gap: .85em; white-space: nowrap }
+.footer-brands a { padding-block: .4rem }
 .school-footer { padding-left: .85em; border-left: 1px solid #d0dce9 }
 footer { margin-top: 2rem }
 @media (max-width: 600px) {
