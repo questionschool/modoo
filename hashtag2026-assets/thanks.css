@@ -48,7 +48,7 @@ header {
   display: flex; align-items: center; justify-content: space-between;
   padding-block: clamp(1.3rem, 2vw, 2.2rem);
 }
-.logo { display: inline-flex; align-items: center; font-size: 1.68rem; font-weight: 860; letter-spacing: -.056em; gap: .38rem; line-height: 1 }
+.logo { display: inline-flex; align-items: center; font-size: clamp(1.22rem, 3vw, 1.68rem); font-weight: 860; letter-spacing: -.056em; gap: .38rem; line-height: 1; white-space: nowrap }
 .logo b { color: var(--blue); font-weight: 845; margin-left: .04em }
 .logo img { width: 1.34em; height: auto }
 .logo img + span + img { margin-left: .43em }
@@ -197,7 +197,7 @@ dialog small,.panel-status:not(:empty) { display: block; text-align: center; col
 @media (max-width: 760px) {
   .hero { min-height: clamp(30rem, 69vw, 34rem) }
   header { padding: 1.27rem 0; width: 91% }
-  .logo { font-size: 1.43rem; gap: .21rem }
+  .logo { font-size: clamp(1.19rem, 3.25vw, 1.43rem); gap: .21rem }
   nav { gap: 1rem }
   nav button { font-size: .92rem }
   nav .share { padding: 0; width: 2.5rem; height: 2.5rem }
@@ -235,7 +235,6 @@ dialog small,.panel-status:not(:empty) { display: block; text-align: center; col
   .hero { min-height: 30.25rem }
   .hero::before { background-size: auto 132%; mask-image: linear-gradient(black 46%, transparent 75%) }
   .landscape { background-size: 116% 45vw; mask-image: linear-gradient(transparent calc(100% - 45vw), black calc(100% - 30vw), black 95%, transparent) }
-  .logo { font-size: 1.24rem }
   nav { gap: .88rem }
   nav .mine { font-size: .88rem; gap: .27rem }
   nav .mine svg { width: 1rem }
@@ -261,7 +260,6 @@ dialog small,.panel-status:not(:empty) { display: block; text-align: center; col
   footer { margin-top: 3.9rem }
 }
 @media (max-width: 370px) {
-  .logo { font-size: 1.08rem }
   nav { gap: .65rem }
   .composer button svg,h2 svg { display: none }
   .hero { min-height: 28rem }
@@ -351,14 +349,14 @@ footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: c
 }
 
 @media (max-width: 600px) {
-  .logo { font-size: clamp(.85rem, 4.3vw, 1.26rem); gap: .14em; white-space: nowrap }
-  .logo img + span + img { margin-left: .34em }
+  .logo { font-size: clamp(.78rem, 3.85vw, 1.26rem); gap: .14em }
+  .logo img { width: 1.22em }
+  .logo img + span + img { margin-left: .23em }
   nav { gap: .4rem }
   nav .mine span { display: none }
   nav .mine,nav .share { width: 2.28rem; height: 2.28rem; border-radius: 50%; background: #ffffffab; border: 1px solid #ffffffc7 }
 }
 @media (max-width: 350px) {
-  .logo { font-size: 4.05vw }
   nav { gap: .2rem }
 }
 
@@ -374,6 +372,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: c
 .book-link { color: #155cd4; font-size: .94rem; font-weight: 680 }
 .book a:hover .book-link { text-decoration: underline; text-underline-offset: .2em }
 .school-icon { display: inline-block; width: 1.45rem; height: 1.45rem; background: url("./question-school.png") center 20% / 373% auto no-repeat }
+.footer-brands { display: flex; align-items: center; justify-content: center; gap: .85em; white-space: nowrap }
+.school-footer { padding-left: .85em; border-left: 1px solid #d0dce9 }
 footer { margin-top: 2rem }
 @media (max-width: 600px) {
   .book { margin-top: 3.1rem }
@@ -382,6 +382,7 @@ footer { margin-top: 2rem }
   .book-label,.book-credit { font-size: .8rem }
   .book p { font-size: .88rem; margin: .5rem 0 }
   .book-link { font-size: .875rem }
-  .school-footer { width: 100%; justify-content: center }
+  .footer-brands { width: 100%; font-size: clamp(.78rem, 4vw, .95rem); gap: .6em }
+  .school-footer { padding-left: .6em }
   footer { margin-top: 1.6rem; row-gap: .1rem }
 }
